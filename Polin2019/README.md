@@ -9,4 +9,4 @@ https://ui.adsabs.harvard.edu/abs/2019ApJ...873...84P/abstract
 File titles are in the form: "{MWD}\_{MHe}\_doubledet..."
 
 
-Please cite the above work if you would like to use these models. If you have a new event that you think might be a double detonation I would be happy to run you a custom model. Please email me at: abigail@caltech.edu
+Please cite the above work if you would like to use these models. If you have a new event that you think might be a double detonation I would be happy to run you a custom model. Please email me at: abigail@purdue.edu
